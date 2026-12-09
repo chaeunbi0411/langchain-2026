@@ -1,0 +1,28 @@
+# 가상환경
+venv/
+.venv/
+__pycache__/
+*.pyc
+.langgraph_api/
+
+# 환경변수 — 절대 커밋 금지 ★
+.env
+.env.*
+!.env.example
+
+# 강의자료 원본 및 로컬 검색 인덱스
+/my_data/
+/lecture_zips/
+/index_my/
+/index_test/
+/.index_my.*
+/.ollama-index-models/
+*.log
+
+# 이클래스 제출 문서 및 Word 임시 파일
+/StudyBot_최종보고서*.docx
+~$*.docx
+
+# 에디터
+.vscode/
+.idea/

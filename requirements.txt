@@ -1,0 +1,14 @@
+python-dotenv
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-ollama
+langgraph
+langchain-mcp-adapters
+fastmcp
+faiss-cpu
+pypdf
+python-pptx
+python-docx
+slack-bolt
+Pillow
